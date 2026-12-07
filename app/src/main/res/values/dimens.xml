@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="marge_normale">16dp</dimen>
+    <dimen name="taille_titre">24sp</dimen>
+    <dimen name="taille_texte">16sp</dimen>
+    <dimen name="zone_tactile_min">48dp</dimen>
+    <dimen name="marge_petite">8dp</dimen>
+    <dimen name="rayon_carte">12dp</dimen>
+    <dimen name="elevation_carte">2dp</dimen>
+    <dimen name="taille_emoji">64sp</dimen>
+    <dimen name="taille_grand_titre">32sp</dimen>
+    <dimen name="rayon_bouton">28dp</dimen>
+    <dimen name="hauteur_bouton">52dp</dimen>
+</resources>

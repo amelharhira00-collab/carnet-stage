@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="fond_page">#121A2B</color>
+    <color name="brand_primary">#5B93E0</color>
+    <color name="brand_dark">#9FC0F0</color>
+    <color name="statut_envoyee">#9AA7BD</color>
+    <color name="statut_entretien">#6FA2E8</color>
+</resources>

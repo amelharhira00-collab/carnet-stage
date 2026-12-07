@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_primary">#1E5AA8</color>
+    <color name="brand_dark">#0F3B73</color>
+    <color name="brand_light">#EAF1FB</color>
+    <color name="rouge_suppr">#C62828</color>
+    <color name="fond_page">#F4F7FC</color>
+    <color name="statut_envoyee">#5B6678</color>
+    <color name="statut_relancee">#EF6C00</color>
+    <color name="statut_entretien">#1E5AA8</color>
+    <color name="statut_acceptee">#2E7D32</color>
+    <color name="statut_refusee">#C62828</color>
+</resources>
